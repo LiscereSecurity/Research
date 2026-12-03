@@ -36,6 +36,13 @@ The wider picture: the threat landscape, protocols, vendors and the state of enc
 | [LB-2026-04](https://liscere.com/research/lb-2026-04/) | The S7 Encryption Gap in the Installed Base | July 2026 | [10.5281/zenodo.24203901](https://doi.org/10.5281/zenodo.24203901) |
 | [LB-2026-05](https://liscere.com/research/lb-2026-05/) | Passive vs Active Methods in OT Security | July 2026 | [10.5281/zenodo.24203903](https://doi.org/10.5281/zenodo.24203903) |
 
+### Guides and field notes
+
+Guides on the rules and standards (NIS2 and the Polish KSC act, IEC 62443, the Cyber Resilience
+Act, the Machinery Regulation) and short field notes on current OT advisories are published at
+[liscere.com/research](https://liscere.com/research.html), in English and Polish. They carry no
+raw evidence or experiment code, so they are not kept in this repository.
+
 All reports are by Bruno Salmazo ([ORCID 0009-0000-4410-3616](https://orcid.org/0009-0000-4410-3616)),
 published by Liscere sp. z o.o. and licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). To cite one, use its DOI; the page
