@@ -13,8 +13,8 @@ the communication-layers diagram), authored externally.
 
 - `report/LB-2026-03.md` — the briefing source (Markdown with YAML front-matter).
 - `report/figures/fig1.png` — Figure 1, the communication-layers diagram.
-- `report/LB-2026-03.pdf` — the published PDF, built from the source with the
-  series template in [`tools/ltr-pdf/`](../tools/ltr-pdf/).
+- `report/LB-2026-03.pdf` — the published PDF, version 1.2 (9 December 2026), identical to
+  the copy archived on Zenodo.
 
 ## Series
 
