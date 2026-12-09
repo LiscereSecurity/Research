@@ -12,8 +12,8 @@ By design it contains **no experimental evidence and no code**: there is no
 ## Contents
 
 - `report/LB-2026-04.md` — the briefing source (Markdown with YAML front-matter).
-- `report/LB-2026-04.pdf` — the published PDF, built from the source with the
-  series template in [`tools/ltr-pdf/`](../tools/ltr-pdf/).
+- `report/LB-2026-04.pdf` — the published PDF, version 1.2 (9 December 2026), identical to
+  the copy archived on Zenodo.
 
 ## Series
 

@@ -18,11 +18,11 @@ Laboratory and hardware work: what was built, what was measured and what the res
 
 | Report | Title | Published | DOI |
 | --- | --- | --- | --- |
-| [LTR-2026-01](https://liscere.com/research/ltr-2026-01/) | Context-Aware Evaluation of Modbus/TCP Actions | June 2026 | [10.5281/zenodo.24203905](https://doi.org/10.5281/zenodo.24203905) |
-| [LTR-2026-02](https://liscere.com/research/ltr-2026-02/) | The Liscere Framework for ICS Control Actions | June 2026 | [10.5281/zenodo.24203907](https://doi.org/10.5281/zenodo.24203907) |
-| [LTR-2026-03](https://liscere.com/research/ltr-2026-03/) | Contextual ICS Evaluation on a Siemens S7-1200 | July 2026 | [10.5281/zenodo.24203909](https://doi.org/10.5281/zenodo.24203909) |
+| [LTR-2026-01](https://liscere.com/research/ltr-2026-01/) | Context-Aware Evaluation of Modbus/TCP Actions | June 2026 | [10.5281/zenodo.25012182](https://doi.org/10.5281/zenodo.25012182) |
+| [LTR-2026-02](https://liscere.com/research/ltr-2026-02/) | The Liscere Framework for ICS Control Actions | June 2026 | [10.5281/zenodo.25012183](https://doi.org/10.5281/zenodo.25012183) |
+| [LTR-2026-03](https://liscere.com/research/ltr-2026-03/) | Contextual ICS Evaluation on a Siemens S7-1200 | July 2026 | [10.5281/zenodo.25012192](https://doi.org/10.5281/zenodo.25012192) |
 | [LTR-2026-04](https://liscere.com/research/ltr-2026-04/) | Passive OT Monitoring under TLS 1.3 | July 2026 | [10.5281/zenodo.24203911](https://doi.org/10.5281/zenodo.24203911) |
-| [LTR-2026-05](https://liscere.com/research/ltr-2026-05/) | OPC UA Security Modes and Passive Observation | July 2026 | [10.5281/zenodo.24203913](https://doi.org/10.5281/zenodo.24203913) |
+| [LTR-2026-05](https://liscere.com/research/ltr-2026-05/) | OPC UA Security Modes and Passive Observation | July 2026 | [10.5281/zenodo.25012195](https://doi.org/10.5281/zenodo.25012195) |
 
 ### Landscape briefings
 
@@ -31,9 +31,9 @@ The wider picture: the threat landscape, protocols, vendors and the state of enc
 | Report | Title | Published | DOI |
 | --- | --- | --- | --- |
 | [LB-2026-01](https://liscere.com/research/lb-2026-01/) | The OT Threat Landscape 2026: From Access to Action | June 2026 | [10.5281/zenodo.24203895](https://doi.org/10.5281/zenodo.24203895) |
-| [LB-2026-02](https://liscere.com/research/lb-2026-02/) | OT Protocol Encryption: A Landscape Survey | July 2026 | [10.5281/zenodo.24203897](https://doi.org/10.5281/zenodo.24203897) |
-| [LB-2026-03](https://liscere.com/research/lb-2026-03/) | OT Protocols and Vendors: A Field Guide | July 2026 | [10.5281/zenodo.24203899](https://doi.org/10.5281/zenodo.24203899) |
-| [LB-2026-04](https://liscere.com/research/lb-2026-04/) | The S7 Encryption Gap in the Installed Base | July 2026 | [10.5281/zenodo.24203901](https://doi.org/10.5281/zenodo.24203901) |
+| [LB-2026-02](https://liscere.com/research/lb-2026-02/) | OT Protocol Encryption: A Landscape Survey | July 2026 | [10.5281/zenodo.25012168](https://doi.org/10.5281/zenodo.25012168) |
+| [LB-2026-03](https://liscere.com/research/lb-2026-03/) | OT Protocols and Vendors: A Field Guide | July 2026 | [10.5281/zenodo.25012176](https://doi.org/10.5281/zenodo.25012176) |
+| [LB-2026-04](https://liscere.com/research/lb-2026-04/) | The S7 Encryption Gap in the Installed Base | July 2026 | [10.5281/zenodo.25012179](https://doi.org/10.5281/zenodo.25012179) |
 | [LB-2026-05](https://liscere.com/research/lb-2026-05/) | Passive vs Active Methods in OT Security | July 2026 | [10.5281/zenodo.24203903](https://doi.org/10.5281/zenodo.24203903) |
 
 ### Guides and field notes
